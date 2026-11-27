@@ -44,7 +44,8 @@ SicurezzaVeicoli/
 ├── sicurezzaveicoli/
 ├── .gitignore
 └── README.md
-Project Status
+
+## Project Status
 This is an academic prototype under development, created as part of my Bachelor's thesis in Computer Engineering.
 
 The system uses a simulated control unit and is not intended for controlling or monitoring a real vehicle.
