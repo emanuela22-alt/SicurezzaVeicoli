@@ -1,0 +1,19 @@
+# Configurazioni locali con credenziali
+**/application-local.properties
+# File e cartelle generati
+**/target/
+
+
+# Flutter e Dart
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/coverage/
+**/android/local.properties
+
+# Configurazioni e segreti locali
+**/.env
+**/.env.*
+**/secrets.h
